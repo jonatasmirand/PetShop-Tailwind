@@ -1,0 +1,196 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.3/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+</head>
+
+<body>
+
+    <section class="w-full h-64 md:h-96 bg-[url('/img/Fundo2.jpg')] bg-cover bg-center bg-no-repeat">
+        <nav>
+            <div class="flex flex-col md:flex-row items-center md:justify-between py-2 px-6">
+                <h1 class="font-sans text-3xl font-bold p-2 text-center md:text-left">Pet shop</h1>
+
+                <button id="menu-btn" class="md:hidden text-3xl">
+                    ☰
+                </button>
+
+                <ul id="menu" class="hidden md:flex flex-col text-center md:flex-row gap-4 mt-2 md:mt-0">
+                    <li><a href="#home" class="hover:text-fuchsia-700">Início</a></li>
+                    <li><a href="#about" class="hover:text-fuchsia-700">Sobre</a></li>
+                    <li><a href="#product" class="hover:text-fuchsia-700">Produtos</a></li>
+                    <li><a href="#testimonials" class="hover:text-fuchsia-700">Depoimentos</a></li>
+                    <li><a href="#contact" class="hover:text-fuchsia-700">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+    </section>
+
+    <div>
+        <section id="home" class="flex flex-col items-center py-8">
+            <h2 class="font-sans text-2xl text-center">Cuidamos do seu pet com amor e qualidade</h2>
+            <img src="/img/Logotipo.png" alt="Logotipo" class="py-8 w-40 md:w-60">
+        </section>
+    </div>
+
+    <section id="About" class="w-full min-h-screen p-6 bg-[url('/img/Fundo.jpg')] bg-cover bg-center bg-no-repeat">
+        <div class="backdrop-blur-sm p-8 rounded-lg mx-auto max-w-3xl shadow-lg">
+            <h2 class="text-4xl font-bold text-center text-blue-600 mb-6">Sobre</h2>
+
+            <p class="text-lg mb-4 leading-relaxed text-center">
+                Tudo começou em 2003, em uma garagem improvisada no Rio de Janeiro,
+                com uma única banheira de bebê e um sonho:
+                cuidar dos pets como se fossem nossos.
+                Naquela época, o Petshop era apenas a Vivi,
+                uma jovem apaixonada por animais,
+                que lavava os cães com as próprias mãos,
+                usando produtos artesanais e muito carinho.
+                O primeiro cliente? Uma poodle chamada Belinha,
+                que se tornou nosso símbolo de perseverança e amor incondicional.
+            </p>
+        </div>
+    </section>
+
+    <section id="product" class="py-8">
+        <h2 class="text-4xl font-bold text-center text-blue-600 mb-6">Produtos</h2>
+        <section class="p-6">
+            <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-6 flex flex-col justify-between text-center">
+
+                <div class="bg-white rounded-lg shadow-lg p-4 text-center flex-1 flex flex-col justify-between">
+                    <img src="/img/brinquedo2.png" alt="Chalesco">
+                    <h2 class="text-xl font-bold mb-2">Brinquedo</h2>
+                    <p class="text-gray-600">Brinquedo Chalesco Osso de Vinil para Cães - Cores Sortidas</p>
+                    <h3 class="font-bold text-center text-2xl">R$ 25,00</h3>
+                    <a href="#contact">
+                        <button
+                            class="font-bold bg-green-600 hover:text-fuchsia-700 cursor-pointer py-2 px-4 rounded">Peça
+                            pelo WhatsApp</button>
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-4 text-center flex-1 flex flex-col justify-between">
+                    <img src="/img/Brinquedo1.png" alt="Bola Espinho">
+                    <h2 class="text-xl font-bold mb-2">Brinquedo</h2>
+                    <p class="text-gray-600">Brinquedo Jambo Bola Espinho TPR com Som Vermelha para Cães</p>
+                    <h3 class="font-bold text-center text-2xl">R$ 8,00</h3>
+                    <a href="#contact">
+                        <button
+                            class="font-bold bg-green-600 hover:text-fuchsia-700 cursor-pointer py-2 px-4 rounded">Peça
+                            pelo WhatsApp</button>
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-4 text-center flex-1 flex flex-col justify-between">
+                    <img src="/img/ração.png" alt="Ração Pedigree">
+                    <h2 class="text-xl font-bold mb-2">Ração</h2>
+                    <p class="text-gray-600">Ração Pedigree Carne e Vegetais Cães Adultos Raças Pequenas e Minis 15 kg
+                    </p>
+                    <h3 class="font-bold text-center text-2xl">R$ 30,00</h3>
+                    <a href="#contact">
+                        <button
+                            class="font-bold bg-green-600 hover:text-fuchsia-700 cursor-pointer py-2 px-4 rounded">Peça
+                            pelo WhatsApp</button>
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-4 text-center flex-1 flex flex-col justify-between">
+                    <img src="/img/Tapete.png" alt="Tapete higiênico">
+                    <h2 class="text-xl font-bold mb-2">Tapete</h2>
+                    <p class="text-gray-600">Tapete Higiênico Tico Pads Expet 50Un</p>
+                    <h3 class="font-bold text-center text-2xl">R$ 40,00</h3>
+                    <a href="#contact">
+                        <button
+                            class="font-bold bg-green-600 hover:text-fuchsia-700 cursor-pointer py-2 px-4 rounded">Peça
+                            pelo WhatsApp</button>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <section id="testimonials" class="py-8">
+        <h2 class="text-4xl font-bold text-center text-blue-600 mb-6">Depoimentos</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+            <div class="bg-white rounded-lg shadow-lg p-4 text-center">
+                <h2 class="text-xl mb-2">🐾 Ana Paula, dona do Thor</h2>
+                <p class="text-gray-600">
+                    “Atendimento maravilhoso! Meu cachorro
+                    saiu do banho todo feliz e cheiroso. Super recomendo o serviço!”</p>
+                <p>⭐⭐⭐⭐⭐</p>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-4 text-center">
+                <h2 class="text-xl mb-2">🐾 Carlos Henrique, tutor da Lili e do Simba</h2>
+                <p class="text-gray-600">“Levo meus dois gatos regularmente e eles
+                    são sempre tratados com muito carinho.
+                    Equipe atenciosa e profissional!”</p>
+                <p>⭐⭐⭐⭐⭐</p>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-4 text-center">
+                <h2 class="text-xl mb-2">🐾 Fernanda Souza, dona da Mel</h2>
+                <p class="text-gray-600">“Ótimos preços e excelente qualidade.
+                    O corte ficou exatamente como eu pedi. Voltarei com certeza!”</p>
+                <p>⭐⭐⭐⭐⭐</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact"
+        class="items-center text-center w-full min-h-screen p-6 bg-[url('/img/fundo3.jpg')] bg-cover bg-center bg-no-repeat">
+
+        <h2 class="text-4xl font-bold text-center text-blue-600 mb-6">Contato</h2>
+
+        <button type="submit" class="font-bold bg-green-600 hover:text-fuchsia-700 cursor-pointer py-2 px-4 rounded">💬
+            Fale Conosco
+            por WhatsApp</button>
+
+        <button type="submit" class="font-bold bg-red-600 hover:text-fuchsia-700 cursor-pointer py-2 px-4 rounded">📞
+            Ligue
+            Agora</button>
+
+        <h2 class=" text-4xl font-bold py-8 text-center text-blue-600 mb-6">Entre em Contato</h2>
+
+        <form class="max-w-lg mx-auto backdrop-blur rounded-lg shadow-lg p-6 space-y-4">
+
+            <label for="name" class="block text-left font-semibold mb-1">Nome</label>
+            <input type="text" id="name" name="name" required
+                class="w-full border  rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                placeholder="Seu nome">
+            </div>
+
+            <div>
+                <label for="email" class="block text-left font-semibold mb-1">E-mail</label>
+                <input type="email" id="email" name="email" required
+                    class="w-full border  rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                    placeholder="seuemail@exemplo.com">
+            </div>
+
+            <div>
+                <label for="message" class="block text-left font-semibold mb-1">Mensagem</label>
+                <textarea id="message" name="message" rows="5" required
+                    class="w-full border rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                    placeholder="Escreva sua mensagem..."></textarea>
+            </div>
+
+            <button type="submit"
+                class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded transition">
+                Enviar Mensagem
+            </button>
+    </section>
+    </form>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="/script.js"></script>
+</body>
+
+</html>
